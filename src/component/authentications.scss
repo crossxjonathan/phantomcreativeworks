@@ -1,0 +1,71 @@
+#authentication {
+  .authentication-container {
+    background-color: rgba(163, 163, 163, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+
+  .authentication-banner {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .authentication-signin {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .authentication-email,
+  .authentication-password,
+  .authentication-phone {
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .button-signin {
+    background-color: rgb(245, 208, 0);
+    color: #000;
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .button-signin:hover {
+    background-color: rgb(231, 177, 0);
+  }
+
+  .join-us p {
+    font-weight: 700;
+    margin-top: 10px;
+  }
+
+  .join-us-button {
+    cursor: pointer;
+    font-weight: 700;
+    color: #000;
+  }
+
+  .join-us-button:hover {
+    color: rgb(231, 208, 0);
+  }
+}
+
+
+@media (max-width: 500px) {
+  #authentication .authentication-container {
+    padding: 20px;
+    max-width: 90%;
+  }
+}
