@@ -1,7 +1,7 @@
 import React from "react";
 import Slider from "react-slick";
 import Slider1 from "../../assets/slider/slider1.jpg";
-import Slider2 from "../../assets/slider/Slider2.jpg";
+import Slider2 from "../../assets/slider/slider2.jpg";
 import Slider3 from "../../assets/slider/slider3.jpg";
 import Slider4 from "../../assets/slider/slider4.jpg";
 // import "slick-carousel/slick/slick.css";
