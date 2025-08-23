@@ -1,0 +1,318 @@
+// HEADER
+#mainwebsite header {
+    width: 100%;
+}
+
+#mainwebsite .headerWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 80px;
+  padding: 10px 50px 10px 30px;
+  position:fixed;
+  z-index: 20;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#mainwebsite .logowebsite{
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+#mainwebsite .headerWrapper .menuheader {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+#mainwebsite .headerWrapper .menuheader p{
+    color: #b78a42;
+   font-weight: 600;
+   cursor: pointer;
+   transition: color 0.2s ease;
+}
+
+
+#mainwebsite .headerWrapper .menuheader p:hover{
+   color: #f0e000;
+}
+
+
+/* Toggle Button (Hamburger) */
+#mainwebsite .menu-toggle {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+// HEADER DASHBOARD
+
+// HEADER
+#mainwebsite header {
+    width: 100%;
+}
+
+#mainwebsite .headerWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 80px;
+  padding: 10px 50px 10px 30px;
+  position:fixed;
+  z-index: 20;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#mainwebsite .logowebsite{
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+#mainwebsite .headerWrapper .menudashboard {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+#mainwebsite .headerWrapper .menudashboard p{
+    color: #b78a42;
+   font-weight: 600;
+   cursor: pointer;
+   transition: color 0.2s ease;
+}
+
+
+#mainwebsite .headerWrapper .menudashboard p:hover{
+   color: #f0e000;
+}
+
+#mainwebsite .headerWrapper .menudashboard .signout p{
+    color: #bb0000;
+   font-weight: 600;
+   cursor: pointer;
+   transition: color 0.2s ease;
+}
+
+
+#mainwebsite .headerWrapper .menudashboard .signout:hover p{
+    color: #ff0000;
+}
+
+
+
+/* Toggle Button (Hamburger) */
+#mainwebsite .menu-toggle {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+
+// FOOTER
+#mainwebsite footer {
+    width: 100%;
+}
+
+#mainwebsite .footerWrapper {
+    position: relative;
+    display: flex;
+    justify-content: space-between; /* gambar di kiri, footer-container di tengah */
+    align-items: flex-start;
+    padding: 30px 100px 60px 30px; /* ruang bawah untuk copyright */
+    background-color: #d4d4c9;
+    flex-wrap: wrap;
+}
+
+#mainwebsite .footerWrapper img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+#mainwebsite .footerWrapper .footer-container {
+    flex: 1;
+    display: flex;
+    gap: 28px;
+    justify-content: baseline; /* ini yang bikin dia di tengah */
+    text-align: left;
+    padding: 30px;
+}
+
+#mainwebsite .footerWrapper .footer-container .footer-right h3{
+    font-weight: 600;
+    color: #b78a42;
+}
+
+#mainwebsite .footerWrapper .footer-container .footer-left h3{
+    font-weight: 600;
+    color: #b78a42;
+}
+
+
+#mainwebsite .footerWrapper .footer-container p{
+    font-weight: 600;
+    color: #b78a42;
+}
+
+
+#mainwebsite .footerWrapper .copyright {
+    position: absolute;
+    bottom: 10px;
+    right: 50px;
+    font-weight: 600;
+    color: #b78a42;
+}
+
+.notif-dropdown {
+  position: absolute;
+  top: 70px; /* Atur sesuai posisi tombol Notification */
+  right: 150px; /* Sesuaikan agar muncul di bawah tombol */
+  width: 280px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  padding: 15px;
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.notif-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.close-icon {
+  font-size: 18px;
+  color: #444;
+  cursor: pointer;
+}
+
+.notif-list {
+  padding-left: 20px;
+}
+
+.notif-list li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  #mainwebsite .menu-toggle {
+    display: block;
+  }
+
+  #mainwebsite .menuheader {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100px;
+    right: 30px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+  }
+
+    #mainwebsite .menuheader p:hover {
+        color: rgb(245, 208, 0);
+    }
+
+  #mainwebsite .menuheader.open {
+    display: flex;
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  #mainwebsite .menuheader p {
+    margin: 10px 0;
+  }
+
+  #mainwebsite .menudashboard {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100px;
+    right: 30px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 15;
+  }
+
+    #mainwebsite .menudashboard p:hover {
+        color: rgb(245, 208, 0);
+    }
+
+  #mainwebsite .menudashboard.open {
+    display: flex;
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  #mainwebsite .menudashboard p {
+    margin: 10px 0;
+  }
+
+  #mainwebsite .footerWrapper {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  #mainwebsite .footerWrapper img {
+    margin-bottom: 20px;
+  }
+
+  #mainwebsite .footerWrapper .footer-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    gap: 20px;
+    text-align: center;
+  }
+
+  #mainwebsite .footerWrapper .footer-container .footer-right,
+  #mainwebsite .footerWrapper .footer-container .footer-left {
+    width: 100%;
+  }
+
+  #mainwebsite .footerWrapper .copyright {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin-top: 20px;
+    text-align: center;
+  }
+}
+
+

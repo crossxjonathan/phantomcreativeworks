@@ -1,0 +1,623 @@
+#dashboard {
+  /*===================================================================================*/
+                    /*===============HOME DASHBOARD====================*/
+  /*===================================================================================*/
+  .dashboard-container {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    padding: 100px;
+    justify-content: space-between;
+  }
+
+    .dashboard-navigation h1{
+      font-weight: 700;
+  }
+
+  .dashboard-navigation {
+  display: grid;
+  flex-direction: column;
+  border: 5px solid #cca700;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #b89600, #e6c700); // efek gradasi
+  margin-top: 20px; // turunkan sedikit
+  padding: 20px; // beri ruang dalam
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); // efek bayangan
+  transition: all 0.3s ease-in-out;
+  }
+
+  .dashboard-navigation h1 {
+    font-size: 24px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 1px 1px 2px #444;
+  }
+
+    .dashboard-navigation h3 {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+    transition: all 0.3s ease;
+  }
+
+    .dashboard-navigation h3:hover {
+    background: #fff;
+    color: #b89600;
+    transform: translateX(10px) scale(1.02);
+    font-weight: 800;
+  }
+  .image-profile img{
+    width: 100px;
+}
+
+.dashboard-main {
+  display: flex;
+  position: relative; /* diperlukan untuk anchor posisi anak */
+  color: #ffffff;
+  width: 70%;
+  height: 200px;
+  justify-content: space-between;
+  padding: 20px;
+  top: 20px;
+  border: 5px solid #cca700;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #b89600, #e6c700); // efek gradasi
+}
+
+  .dashboard-main h1, h2 {
+        text-shadow: 1px 1px 2px #444;
+        font-weight: 700;
+  }
+
+    .dashboard-main p {
+      font-size: large
+  }
+
+.edit-background {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  color: #fff; /* atau warna lain sesuai tema */
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 18px;
+}
+
+.edit-background:hover {
+  color: #000;
+}
+
+
+
+  /*===================================================================================*/
+                    /*===============PROFILE DASHBOARD====================*/
+  /*===================================================================================*/
+
+.profile-container, .order-container, .bookmark-container {
+  width: 100%;
+  display: grid;
+  padding: 20px;
+  gap: 20px; /* tambahkan gap antar elemen */
+}
+
+.title-profile, .title-order, .title-bookmark{
+  width: 50%;
+  height: 100px;
+  background: linear-gradient(145deg, #616161,#9b9b9b);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.title-profile h2, .title-order h2, .title-bookmark h2 {
+  font-weight: 700;
+  color: #ccc;
+}
+
+.add-image {
+  width: 50%;
+  height: 200px;
+  display: grid;
+  justify-items: center;
+  border: #000000 dashed 5px;
+  cursor: pointer;
+}
+
+.add-image img {
+  width: 100px;
+  padding-top: 50px;
+}
+
+.form-profile {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr; /* pastikan satu kolom */
+}
+
+.form-profile p {
+  font-weight: 600;
+  margin-bottom: 5px; /* beri jarak kecil antara label dan input */
+}
+
+.birth-date-select {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+
+  select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+  }
+}
+
+.button-profile {
+    width: 30%;
+    background-color: rgb(245, 208, 0);
+    color: #000;
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+
+  .button-profile:hover {
+    background-color: rgb(231, 177, 0);
+  }
+
+
+
+  /*===================================================================================*/
+                    /*===============ORDER DASHBOARD====================*/
+  /*===================================================================================*/
+.table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* jarak antar baris */
+  width: 100%;
+}
+
+.table-order {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  background: #444;
+  border: #929292 solid 2px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.table-order p{
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.content-order {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  cursor: pointer;
+  padding: 10px;
+  border: #929292 solid 2px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.content-order:hover {
+  background: #ddb500;
+  transition: background-color 0.5s ease;
+  -webkit-transition: background-color 0.5s ease;
+  -moz-transition: background-color 0.5s ease;
+  -ms-transition: background-color 0.5s ease;
+  -o-transition: background-color 0.5s ease;
+}
+
+.content-order p{
+    font-weight: 700;
+    color: #777777;
+}
+
+.content-order:hover {
+  background: #ddb500;
+}
+
+.content-order:hover p {
+  color: #ffffff;
+}
+
+
+.table-order,
+.content-order {
+  display: grid;
+  grid-template-columns: 1fr 3fr 2fr 2fr 1fr; /* Tetap kolom rapi */
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  border: #929292 solid 2px;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+
+.table-order {
+  background: #444;
+}
+
+.table-order p {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.content-order p {
+  font-weight: 700;
+  color: #777777;
+}
+
+.table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-self: center; /* Biar Qty di tengah kolom grid */
+  position: relative;
+  bottom: 6px;
+}
+
+.qty-control button {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: #444 solid 2px;
+}
+
+.qty-control button:hover {
+  background-color: #ddb500;
+}
+
+.qty-control span {
+  min-width: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #777;
+}
+
+.calculate-container {
+  display: grid;
+  justify-content: end;
+}
+
+.calculate-container h3{
+    font-weight: 700;
+    color: #777;
+}
+
+.calculate-container span{
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.button-profile {
+    width: 100%;
+    background-color: rgb(245, 208, 0);
+    color: #000;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+
+  .button-profile:hover {
+    background-color: rgb(231, 177, 0);
+    color: #ffffff;
+  }
+
+
+  /*===================================================================================*/
+                    /*===============BOOKMARK DASHBOARD====================*/
+  /*===================================================================================*/
+
+
+.cardbookmark-container {
+  width: 220px; /* lebih kecil dari sebelumnya */
+  display: grid;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 12px; /* dikurangi */
+  overflow: hidden;
+  margin: 15px;
+  border: 1px solid #b78a42;
+  justify-items: center;
+  border-radius: 8px;
+}
+
+.cardbookmark-container .bookmark {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  padding: 5px;
+}
+
+.cardbookmark-container .bookmark img {
+  width: 24px;
+}
+
+.cardbookmark-container .card-image img {
+  width: 180px; /* kecilkan ukuran gambar */
+  border-radius: 8px;
+}
+
+.cardbookmark-container .card-title {
+  padding: 8px;
+}
+
+.cardbookmark-container .card-title h3 {
+  color: black;
+  font-size: 14px; /* kecilkan ukuran font */
+  font-weight: 700;
+  text-align: center;
+}
+
+.cardbookmark-container .cardbutton-container {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.cardbookmark-container .cardbutton-container .button-yellow {
+  width: 100%;
+  font-size: 14px;
+  background-color: #9e8600;
+  color: #ffffff;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px;
+  text-align: center;
+}
+
+.cardbookmark-container .cardbutton-container .button-yellow:hover {
+  background-color: #d3b300;
+  box-shadow: 0 0 5px 1px rgba(207, 211, 0, 0.8);
+}
+
+
+.bookmark-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 kolom */
+  gap: 20px;
+  justify-content: center;
+}
+
+    .see-more-button-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+
+      .see-more-button {
+        background-color: #9e8600;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: large;
+        font-weight: bold;
+        transition: background-color 0.3s;
+
+        &:hover {
+          background-color: #d3b300;
+        }
+      }
+    }
+
+
+
+  /* ====================== MEDIA QUERY FOR TABLET ====================== */
+
+
+/* === 📱 Tablet (769px – 1023px) === */
+@media (min-width: 769px) and (max-width: 1023px) {
+  .table-order,
+  .content-order {
+    grid-template-columns: 1fr 2fr 1fr 2fr 1fr; /* Sedikit lebih sempit dari desktop */
+    padding: 8px;
+    height: auto;
+  }
+
+  .table-order p,
+  .content-order p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding: 40px;
+    gap: 20px;
+  }
+
+  .dashboard-navigation {
+    width: 100%;
+  }
+
+  .dashboard-main {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+  }
+
+  .image-profile img {
+    width: 80px;
+    margin: 10px 0;
+  }
+
+  .title-profile,
+  .title-order,
+  .title-bookmark {
+    width: 100%;
+  }
+
+  .add-image {
+    width: 70%;
+  }
+
+  .button-profile {
+    width: 50%;
+  }
+
+  .profile-container {
+  padding: 0px;
+}
+
+  .title-profile {
+    width: 70%;
+  }
+
+  .button-profile {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .table-order,
+  .content-order {
+    grid-template-columns: 1fr 3fr 2fr 2fr 1fr; /* Tetap sejajar 5 kolom */
+    height: auto;
+  }
+
+  .table-order p,
+  .content-order p {
+    margin: 4px 0;
+    font-size: 14px;
+  }
+
+  .content-order {
+    background-color: #f9f9f9;
+  }
+
+  .table-order {
+    display: flex;
+  }
+
+    .bookmark-card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .qty-control {
+  bottom: 0px;
+  right: 0px;
+}
+
+}
+
+/* ====================== MEDIA QUERY FOR MOBILE ====================== */
+@media screen and (max-width: 480px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .dashboard-navigation {
+    margin-top: 10px;
+    padding: 10px;
+
+    h1 {
+      font-size: 20px;
+    }
+
+    h3 {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+  .dashboard-main {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 15px;
+  }
+
+  .image-profile img {
+    width: 60px;
+  }
+
+  .title-profile,
+  .title-order,
+  .title-bookmark {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .add-image {
+    width: 100%;
+    height: 150px;
+  }
+
+  .add-image img {
+    width: 60px;
+    padding-top: 40px;
+  }
+
+  .form-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .birth-date-select {
+    flex-direction: column;
+  }
+}
+  .bookmark-card {
+    grid-template-columns: 1fr;
+  }
+
+}
+}

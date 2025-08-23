@@ -1,0 +1,52 @@
+#aboutuspage {
+  width: 100%;
+
+  .aboutus-container {
+    padding: 100px;
+  }
+
+  .aboutus-container .aboutus-title {
+    width: 400px;         /* fix ukuran biar tidak berubah */
+    height: 100px;        /* tetap 100px di semua layar */
+    background: linear-gradient(145deg, #616161,#9b9b9b);
+    padding: 20px;
+    border-radius: 10px;
+    flex-wrap: nowrap;
+  }
+
+  .aboutus-container .aboutus-title h1 {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 2rem;      /* fix ukuran font biar tidak ikut scaling */
+  }
+
+  p {
+    padding: 30px 0px;
+  }
+
+  .back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #b78a42;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #947139;
+}
+
+
+  @media (max-width: 768px) {
+    .aboutus-container .aboutus-title {
+      width: 295px;  
+    }
+  }
+}
